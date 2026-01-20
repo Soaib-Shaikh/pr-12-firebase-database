@@ -6,6 +6,10 @@ A modern, responsive Todo application built with React and Firebase Realtime Dat
 
 This project is a full-stack Todo application that demonstrates the integration of React with Firebase Realtime Database. Users can create, read, update, and delete todos with real-time synchronization across all connected clients.
 
+## Deploy Link
+
+Link :- 
+
 ## Features
 
 - **Create Todos**: Add new todo items with a simple form
@@ -33,7 +37,7 @@ This project is a full-stack Todo application that demonstrates the integration 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/firebase-todo-app.git
+   git clone https://github.com/Soaib-Shaikh/pr-12-firebase-database.git
    cd firebase-todo-app
    ```
 
